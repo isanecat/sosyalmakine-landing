@@ -1,1 +1,0 @@
-# sosyalmakine-landing
